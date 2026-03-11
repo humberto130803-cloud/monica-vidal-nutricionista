@@ -1,0 +1,35 @@
+{
+  "google": {
+    "name": "Mónica Vidal",
+    "category": "Nutricionista",
+    "address": "Centro Pacific Center Torre A The Panama Clinic, C. Ramon H. Jurado, Panamá, Provincia de Panamá",
+    "phone": "6853-5079",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 9 a.m. a 7 p.m., Copiar el horario de atención"
+    },
+    "rating": "5.0",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Hector Castillo\n3 opiniones",
+        "stars": "5",
+        "text": "Perfecta atención, muy detallista con las guías nutricionales. 100% recomendada"
+      },
+      {
+        "name": "Hector Castillo\n3 opiniones",
+        "stars": "5",
+        "text": "Perfecta atención, muy detallista con las guías nutricionales. 100% recomendada"
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T14:15:30.772469"
+}

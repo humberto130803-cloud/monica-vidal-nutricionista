@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Brand colors — warm gold + earth brown palette */
+  --color-gold: #C9A96E;
+  --color-gold-dark: #A8843F;
+  --color-gold-light: #E8D5B0;
+  --color-green: #5C7A4E;
+  --color-green-dark: #3D5535;
+  --color-green-light: #8AAF78;
+  --color-earth: #3B3228;
+  --color-earth-mid: #5C4D3F;
+  --color-cream: #F7F3EC;
+  --color-sand: #E8D5B0;
+
+  --font-heading: 'Fraunces', Georgia, serif;
+  --font-body: 'Mulish', system-ui, sans-serif;
+  --font-script: 'Dancing Script', cursive;
+}
+
+@layer base {
+  html {
+    background: #3B3228;
+  }
+  body {
+    font-family: var(--font-body);
+    background: #3B3228;
+    color: white;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
